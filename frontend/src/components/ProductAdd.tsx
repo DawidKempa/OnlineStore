@@ -13,5 +13,5 @@ export default function ProductAdd() {
   const [categories, setCategories] = useState([]);
   const [categoriesLoading, setCategoriesLoading] = useState(true);
 
-  return <div>tutaj mamy do dokończenia dodawanie produktów</div>;
+  return <div>tutaj mamy do dokończenia dodawanie produktów test</div>;
 }
